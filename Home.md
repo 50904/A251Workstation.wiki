@@ -13,6 +13,7 @@ Käyttöjärjestelmä asennetaan USB-laittelta ja se saadaan käynnistäväksi l
 * Windows Media Creation tool, https://www.microsoft.com/en-us/software-download/windows10
 * Rufus https://rufus.ie/en/
 * Balena Etcher https://etcher.balena.io/
+* Ventoy https://ventoy.net/en/index.html
 
 Oppilaitoksen koneissa käynnistäminen USB-laitteilla on estetty BIOS-asetuksissa. Asennuksen mahdollistamiseksi on muutettava käynnistysasetuksia.
 

@@ -25,3 +25,8 @@ Orange Data Mining
 
 # Apuohjelmat
 * 7-zip
+
+# Virtualisointi työkalut
+* VMWare Workstation
+* Windows Subsystem for Linux (WSL)
+* Docker Desktop

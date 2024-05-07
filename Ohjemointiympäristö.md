@@ -8,3 +8,13 @@
 * Qt Designer
 * Bootstrap Studio
 * Docker Desktop
+* Node.js
+
+# Tietokantatykalut
+
+* PostgreSQL
+* Microsoft SQL Server
+* PGAdmin
+* SQL Server Management Studio
+* SQL Power Architect
+* Dbeaver

@@ -11,7 +11,7 @@
 * Postman
 * Figma
 
-# Tietokantatykalut
+# Tietokantatyökalut
 
 * PostgreSQL
 * Microsoft SQL Server
